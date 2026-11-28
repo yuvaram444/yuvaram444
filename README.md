@@ -43,7 +43,6 @@
 
 <p align="center">
   <img height="180" src="https://github-readme-stats.vercel.app/api?username=yuvaram444&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yuvaram444&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 </p>
 
 
